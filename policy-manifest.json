@@ -1,13 +1,15 @@
 {
   "version": 4,
-  "prepared": "2026-11-15",
+  "prepared": "2026-11-30",
   "url": "https://duremarus148.github.io/tgshka-hos-privacy/",
   "languages": [
     "en",
     "ru"
   ],
+  "appVersion": "1.0.12",
+  "appVersionCode": 1010012,
   "sha256": {
-    "index.html": "9264212fe821ca5305c729c556acf3204a84cce5dde5c37ffee4767248fa0100",
-    "ru/index.html": "c5ecd580cf9832f949748ca3082054e2023b27cc8042e80c829d4394f5e07bf8"
+    "index.html": "bde92c96ed9d30902a6ecbae1a17b0f39bdc5673c0fc1fed12265ceba2091fc4",
+    "ru/index.html": "2655acd16dc3bbea1d960efac952144462a0fd62167b406a6890b37ee10cb006"
   }
 }

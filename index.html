@@ -20,7 +20,7 @@ th { background: color-mix(in srgb, var(--line) 35%, transparent); }
 <body>
 <main>
 <h1>TGshka HOS — Privacy Policy</h1>
-<p class="meta"><em>Version 4 · prepared 15 November 2026; applies to the release requesting consent version 4 · previous version 3: 2 November 2026 · <a href="ru/">Русская версия</a></em></p>
+<p class="meta"><em>Version 4 · TGshka HOS 1.0.12 (1010012) · revised 30 November 2026 · <a href="ru/">Русская версия</a></em></p>
 <p>TGshka HOS is an unofficial Telegram client for HarmonyOS watches. It is not affiliated with, endorsed by or supported by Telegram. It talks to Telegram through the official Telegram API (the TDLib library).</p>
 <p>This document says what happens to your data when you use the app. The short version: <strong>the developer of TGshka HOS has no servers and receives nothing from the app</strong> — no account data, no messages, no analytics, no crash reports, no advertising identifiers. Account messages travel between your watch and Telegram. Optional model downloads and configured proxies also contact the recipients described in section 3.</p>
 <h2>1. Who is responsible for what</h2>
@@ -52,14 +52,14 @@ th { background: color-mix(in srgb, var(--line) 35%, transparent); }
 <h2>3. Other network connections</h2>
 <p>Besides Telegram (directly or through a proxy you configured), the app connects to:</p>
 <ul><li><strong>huggingface.co</strong> or its mirror <strong>hf-mirror.com</strong> — only to download a Whisper dictation model: when you ask for one (Settings → Dictation), or, after acceptance of the current privacy notice, by itself when your dictation language has no model inside the app (only Russian has one, and it is also downloaded for Russian if that model does not run on your watch), none is on the watch yet, and the watch is on its own Wi‑Fi while the app is open — never through your phone. Remove the model or stop that download, and none is downloaded by itself again until you download one yourself. The request contains nothing about you beyond what any download reveals (your IP address).</li><li><strong>A proxy bridge page</strong> — only if you add a proxy of the "web proxy" type; the address is the one you entered.</li><li><strong>Your phone on the same Wi-Fi network</strong> — only while you use "Add proxy from phone": the watch shows a one-time address and code, and the page you open on the phone sends the proxy link to the watch. Nothing leaves your local network. This local HTTP channel is not encrypted: use a trusted Wi-Fi network; someone able to observe that network may see the proxy credentials. A one-time token and confirmation do not provide encryption.</li></ul>
+<p>TGshka HOS synchronizes with Telegram while its interface is open on the watch. The connection is paused when you leave the app and resumes when you return. A system notification can show an update the app has already received. Messages sent while the app is closed are fetched after you reopen it.</p>
 <h2>4. Permissions</h2>
 <div class="table"><table><thead><tr><th>Permission</th><th>Used for</th><th>When it is asked</th></tr></thead><tbody>
 <tr><td>Internet, network state</td><td>Talking to Telegram</td><td>Granted by the system at install</td></tr>
-<tr><td>Notifications</td><td>Telling you about new messages</td><td>After you have signed in</td></tr>
+<tr><td>Notifications</td><td>Letting the watch show updates received while the app is open</td><td>After you have signed in</td></tr>
 <tr><td>Microphone</td><td>Recording voice messages; dictation</td><td>The first time you record or dictate</td></tr>
 <tr><td>Location (approximate / precise)</td><td>Sending your location to a chat</td><td>The first time you send a location</td></tr>
 <tr><td>Vibration</td><td>Notification and scrolling feedback</td><td>Granted by the system at install</td></tr>
-<tr><td>Running in the background</td><td>Keeping the connection to Telegram so messages arrive while the app is not on screen (Settings → Background; can be turned off)</td><td>Granted by the system at install</td></tr>
 </tbody></table></div>
 <p>The app works without the microphone and location permissions; only the features that need them are unavailable.</p>
 <h2>5. How long data is kept, and how to delete it</h2>
