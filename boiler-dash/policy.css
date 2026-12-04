@@ -1,0 +1,18 @@
+* { box-sizing: border-box }
+html { color-scheme: light dark }
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: .8rem;
+}
+h1, h2 { line-height: 1.2; overflow-wrap: anywhere }
+h2 { font-size: 1.3rem; margin-top: 1.65rem; scroll-margin-top: 1rem }
+a { text-underline-offset: .15em }
